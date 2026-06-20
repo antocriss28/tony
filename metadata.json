@@ -1,0 +1,6 @@
+{
+  "name": "Hardcore Heart",
+  "description": "A gamified, pixel-art style RPG wellness tactical assistant. Track your health and energy (HP), log your sleep cycles with moon phases, share community notes on a dynamic bulletin board, and engage with the SYSTEM.DOG wellness companion and advice hub driven by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
